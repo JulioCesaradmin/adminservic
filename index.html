@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+  <meta name="description" content="Pet Shop 64.718.038 Julio Cesar de Oliveira - Comércio varejista de animais vivos e artigos para pets em Coronel Fabriciano, MG. Confiança e qualidade para seu pet.">
+  <title>Pet Shop | 64.718.038 Julio Cesar de Oliveira</title>
+  <!-- SEO básico -->
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://seu-dominio.com.br">
+  <!-- Google Ads (estrutura preparada) -->
+  <meta name="google-adsense-account" content="ca-pub-xxxxxxxxxxxxxxxx">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- AVISO PRIVADO --- */
+    .private-badge {
+      background: #0b3b2c;
+      color: #e2f0e8;
+      text-align: center;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      border-bottom: 2px solid #2e7d5e;
+    }
+    .private-badge span {
+      background: #f5b342;
+      color: #0b2c1f;
+      padding: 0 12px;
+      border-radius: 30px;
+      font-weight: 700;
+      margin-left: 8px;
+      display: inline-block;
+    }
+
+    /* --- HEADER / TOPO --- */
+    .header-top {
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+      padding: 16px 0;
+      border-bottom: 1px solid #e9edf0;
+    }
+    .header-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .logo-area h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #0e4f3a;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+    }
+    .logo-area .tagline {
+      font-size: 0.85rem;
+      color: #4b5b66;
+      font-weight: 400;
+      margin-top: 2px;
+    }
+    .header-cta {
+      background: #1f7b5a;
+      color: white;
+      padding: 10px 28px;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 14px rgba(26, 115, 79, 0.25);
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .header-cta:hover {
+      background: #146a4a;
+      transform: scale(1.02);
+      box-shadow: 0 10px 20px rgba(26, 115, 79, 0.3);
+    }
+
+    /* --- HERO SECTION --- */
+    .hero {
+      background: linear-gradient(135deg, #1a2e26 0%, #0e2b1e 100%), url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgdmlld0JveD0iMCAwIDgwIDgwIj48cmVjdCB3aWR0aD0iODAiIGhlaWdodD0iODAiIGZpbGw9IiMwYzI4MWYiLz48cGF0aCBkPSJNMzAgMTBjMTAgMCAxOCA4IDE4IDE4cy04IDE4LTE4IDE4LTE4LTgtMTgtMTggOC0xOCAxOC0xOHoiIGZpbGw9IiMxYzVhNDAiIG9wYWNpdHk9IjAuMiIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNjAiIHI9IjEyIiBmaWxsPSIjMjg2YjRjIiBvcGFjaXR5PSIwLjE1Ii8+PC9zdmc+');
+      background-size: cover, 180px;
+      background-blend-mode: overlay;
+      background-position: center;
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      padding: 40px 0;
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 26, 19, 0.70);
+      backdrop-filter: brightness(0.85);
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      width: 100%;
+    }
+    .hero-content h1 {
+      font-size: 3.4rem;
+      font-weight: 800;
+      color: white;
+      line-height: 1.1;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.2);
+      margin-bottom: 16px;
+    }
+    .hero-content h1 span {
+      color: #f9d37a;
+    }
+    .hero-sub {
+      font-size: 1.2rem;
+      color: #dfefe7;
+      margin-bottom: 28px;
+      max-width: 90%;
+      font-weight: 400;
+    }
+    .check-list {
+      list-style: none;
+      margin-bottom: 32px;
+    }
+    .check-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #eaf5ef;
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+    .check-list li::before {
+      content: "✓";
+      background: #2e9e73;
+      color: white;
+      font-weight: 700;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .btn-primary {
+      background: #1f9b6e;
+      border: none;
+      padding: 16px 44px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: white;
+      box-shadow: 0 12px 28px rgba(26, 140, 85, 0.4);
+      transition: all 0.2s;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .btn-primary:hover {
+      background: #158053;
+      transform: translateY(-3px);
+      box-shadow: 0 18px 32px rgba(26, 140, 85, 0.5);
+    }
+
+    /* Formulário */
+    .hero-form {
+      background: white;
+      padding: 32px 28px;
+      border-radius: 28px;
+      box-shadow: 0 30px 50px rgba(0, 20, 10, 0.35);
+      backdrop-filter: blur(2px);
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .hero-form h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #0e2f22;
+      margin-bottom: 6px;
+    }
+    .hero-form p {
+      color: #3f5a4e;
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 14px 16px;
+      border: 1px solid #d0dbd4;
+      border-radius: 40px;
+      font-size: 1rem;
+      background: #f6faf8;
+      transition: 0.2s;
+    }
+    .form-group input:focus {
+      border-color: #1f9b6e;
+      outline: none;
+      background: white;
+      box-shadow: 0 0 0 4px rgba(31, 155, 110, 0.15);
+    }
+    .form-btn {
+      width: 100%;
+      background: #0e4f3a;
+      border: none;
+      padding: 16px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: white;
+      transition: 0.2s;
+      cursor: pointer;
+      margin-top: 6px;
+      box-shadow: 0 8px 18px rgba(14, 79, 58, 0.25);
+    }
+    .form-btn:hover {
+      background: #0b3f2e;
+      transform: scale(1.01);
+    }
+
+    /* seções */
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #0e3d2c;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .section-sub {
+      text-align: center;
+      color: #3d5a4c;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin: 30px 0 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 32px 22px 28px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+      transition: 0.25s;
+      border: 1px solid #ebf1ed;
+      text-align: center;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(22, 80, 52, 0.08);
+      border-color: #c5ddd0;
+    }
+    .card-icon {
+      font-size: 3.2rem;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .card h4 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #0a3928;
+    }
+    .card p {
+      color: #2b4a3a;
+      font-size: 0.98rem;
+    }
+    .card .btn-card {
+      margin-top: 18px;
+      background: #eaf3ee;
+      border: none;
+      padding: 10px 28px;
+      border-radius: 60px;
+      font-weight: 600;
+      color: #146a4a;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    .card .btn-card:hover {
+      background: #1f9b6e;
+      color: white;
+      box-shadow: 0 6px 14px rgba(31, 155, 110, 0.2);
+    }
+
+    /* rodapé */
+    .footer {
+      background: #0b281e;
+      color: #d2e3da;
+      padding: 40px 0 24px;
+      margin-top: 40px;
+      border-top: 4px solid #1f7b5a;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px 50px;
+      margin-bottom: 28px;
+    }
+    .footer h5 {
+      color: white;
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      letter-spacing: 0.3px;
+    }
+    .footer p {
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+    .footer .small {
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+    .footer-divider {
+      border-top: 1px solid #214f3a;
+      margin: 20px 0 16px;
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: #9ab8a8;
+    }
+    .footer a {
+      color: #b4d9c4;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* responsivo */
+    @media (max-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .hero-content h1 {
+        font-size: 2.6rem;
+      }
+      .hero-sub {
+        max-width: 100%;
+      }
+      .cards-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (max-width: 640px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+      .logo-area h1 {
+        font-size: 1.5rem;
+      }
+      .header-cta {
+        padding: 8px 20px;
+        font-size: 0.85rem;
+      }
+      .hero-form {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- AVISO PRIVADO -->
+<div class="private-badge">
+  📍 Empresa privada – 64.718.038 Julio Cesar de Oliveira <span>CNPJ 64.718.038/0001-87</span>
+</div>
+
+<!-- TOPO -->
+<header class="header-top">
+  <div class="container header-flex">
+    <div class="logo-area">
+      <h1>🐾 Pet Shop &amp; Cia</h1>
+      <div class="tagline">64.718.038 Julio Cesar de Oliveira • MEI</div>
+    </div>
+    <button class="header-cta" onclick="document.getElementById('form-hero').scrollIntoView({behavior:'smooth'})">Agendar Visita</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <h1>Seu pet merece <span>cuidado especial</span></h1>
+      <p class="hero-sub">Alimentos, acessórios e animais vivos com procedência e carinho. Há mais de 5 meses atendendo em Coronel Fabriciano – MG.</p>
+      <ul class="check-list">
+        <li>Rações premium e naturais</li>
+        <li>Animais vivos com saúde garantida</li>
+        <li>Atendimento personalizado</li>
+      </ul>
+      <button class="btn-primary" onclick="document.getElementById('form-hero').scrollIntoView({behavior:'smooth'})">Quero conhecer</button>
+    </div>
+    <div class="hero-form" id="form-hero">
+      <h3>Fale conosco</h3>
+      <p>Preencha e receba um cupom de boas-vindas</p>
+      <form>
+        <div class="form-group"><input type="text" placeholder="Seu nome" required></div>
+        <div class="form-group"><input type="email" placeholder="E-mail" required></div>
+        <div class="form-group"><input type="tel" placeholder="WhatsApp"></div>
+        <button class="form-btn" type="submit">Enviar mensagem</button>
+        <p style="font-size:0.8rem; margin-top:10px; color:#486c58;">*Respondemos em até 2h</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section style="padding: 60px 0 30px;">
+  <div class="container">
+    <h2 class="section-title">Como funciona</h2>
+    <p class="section-sub">Atendimento simples, transparente e feito para você e seu pet.</p>
+    <div class="cards-grid">
+      <div class="card"><span class="card-icon">📞</span><h4>1. Contato</h4><p>Fale pelo formulário, WhatsApp ou visite nossa loja em Coronel Fabriciano.</p><button class="btn-card">Saiba mais</button></div>
+      <div class="card"><span class="card-icon">🐕</span><h4>2. Escolha</h4><p>Selecione entre rações, acessórios ou animais vivos com todo suporte.</p><button class="btn-card">Ver produtos</button></div>
+      <div class="card"><span class="card-icon">❤️</span><h4>3. Acompanhamento</h4><p>Pós-venda com dicas e orientações para o bem-estar do seu pet.</p><button class="btn-card">Fale conosco</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSSOS SERVIÇOS -->
+<section style="padding: 20px 0 50px; background: #f4f8f6;">
+  <div class="container">
+    <h2 class="section-title">Nossos serviços</h2>
+    <p class="section-sub">Produtos e serviços com qualidade e procedência.</p>
+    <div class="cards-grid">
+      <div class="card"><span class="card-icon">🍖</span><h4>Alimentos &amp; Ração</h4><p>Rações secas, úmidas, naturais e suplementos para todas as idades.</p><button class="btn-card">Comprar</button></div>
+      <div class="card"><span class="card-icon">🧸</span><h4>Artigos &amp; Acessórios</h4><p>Brinquedos, coleiras, camas, comedouros e muito mais.</p><button class="btn-card">Ver coleção</button></div>
+      <div class="card"><span class="card-icon">🐹</span><h4>Animais vivos</h4><p>Pássaros, roedores, peixes e répteis com saúde e documentação.</p><button class="btn-card">Adotar</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- RODAPÉ PROFISSIONAL -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h5>📌 64.718.038 Julio Cesar de Oliveira</h5>
+        <p><strong>CNPJ:</strong> 64.718.038/0001-87</p>
+        <p><strong>Razão Social:</strong> 64.718.038 Julio Cesar de Oliveira</p>
+        <p><strong>Data Abertura:</strong> 26/01/2026 <span class="small">(há 5 meses 19 dias)</span></p>
+        <p><strong>Porte:</strong> Microempreendedor Individual (MEI)</p>
+        <p><strong>Natureza Jurídica:</strong> Empresário (Individual)</p>
+      </div>
+      <div>
+        <h5>📋 Cadastro</h5>
+        <p><strong>Opção MEI:</strong> Sim</p>
+        <p><strong>Opção Simples:</strong> Sim</p>
+        <p><strong>Data opção Simples:</strong> 26/01/2026</p>
+        <p><strong>Capital Social:</strong> R$ 40.000,00</p>
+        <p><strong>Tipo:</strong> Matriz</p>
+        <p><strong>Situação:</strong> Ativa</p>
+        <p><strong>Data Situação:</strong> 26/01/2026</p>
+      </div>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <span>📍 Coronel Fabriciano – MG</span>
+      <span>Atividade: 47.89-0-04 · Comércio varejista de animais vivos e artigos para pets</span>
+      <a href="#">Política de Privacidade</a>
+    </div>
+    <div style="margin-top: 16px; font-size:0.8rem; opacity:0.7; text-align:center;">
+      © 2026 64.718.038 Julio Cesar de Oliveira – Empresa privada. Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
+
+<!-- pequeno ajuste para scroll -->
+<script>
+  (function() {
+    // somente para suavizar o clique nos botões que usam scroll
+    document.querySelectorAll('button[onclick*="scrollIntoView"]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = btn.getAttribute('onclick').match(/'(#[^']+)'/)?.[1];
+        if(targetId) {
+          document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
